@@ -19,7 +19,8 @@
 <style>
 .check-hero{padding:44px 0 20px;background:radial-gradient(60% 50% at 70% 100%,rgba(227,93,20,.28),transparent 70%),var(--soot)}
 .kicker{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#e3261a;font-size:1.3rem;margin:0 0 8px}
-.check-hero h1{font-size:clamp(2.6rem,8vw,5.6rem)}
+.check-hero h1{font-size:clamp(2.2rem,5.2vw,3.9rem)}
+.check-hero{padding:28px 0 10px}
 .lede{font-size:1.25rem;max-width:60ch}
 .counter{display:inline-block;margin:18px 0 0;padding:12px 18px;border:2px solid var(--brass);border-radius:8px;font-family:var(--display);font-size:1.6rem;text-transform:uppercase;letter-spacing:.03em;color:var(--brass)}
 .counter b{color:var(--bone);font-size:2.2rem}
@@ -43,7 +44,7 @@
 .share{display:flex;flex-direction:column;gap:8px;margin-top:12px}
 .share a,.share button{display:block;text-align:center;text-decoration:none;background:transparent;border:2px solid var(--brass);color:var(--brass);border-radius:6px;padding:12px;font-family:var(--display);font-size:1.3rem;text-transform:uppercase;cursor:pointer;margin:0;width:100%}
 .together{background:#1d1613;border-radius:10px;padding:18px 20px;margin-top:24px;font-style:italic}
-@media (max-width:860px){.grid{grid-template-columns:1fr}.signbox{position:static}}
+@media (max-width:860px){.grid{grid-template-columns:1fr}.signbox{position:static;order:-1}}
 </style>
 </head>
 <body>
@@ -64,6 +65,7 @@
     <p class="kicker">Petition &middot; Check the Firefighter</p>
     <h1>We check the engine. Nobody checks the firefighter.</h1>
     <p class="lede">Sign in 10 seconds. No account. No money ask. Just your name, email and ZIP code.</p>
+    <a class="cta" href="#signbox" style="margin-top:14px">Sign now &darr;</a><br>
     <div class="counter" id="counter" aria-live="polite"><b id="count">&hellip;</b> people have checked the firefighter</div>
   </div>
 </section>
