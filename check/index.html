@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Check the Firefighter: Sign in 10 Seconds — Chief Chuck E Carroll</title>
+<title>Check the Firefighter: Sign the Petition in 10 Seconds — Chief Chuck E Carroll</title>
 <meta name="description" content="Every shift we check the engine. Nobody checks the firefighter. Sign to ask for a paid, confidential mental health check-in once a year for every California firefighter. No account. No money. 10 seconds.">
-<meta property="og:title" content="Check the Firefighter: sign in 10 seconds">
+<meta property="og:title" content="Check the Firefighter: sign the petition in 10 seconds">
 <meta property="og:description" content="We check the engine every shift. Nobody checks the firefighter. No account, no money ask. Name, email, ZIP. Done.">
 <meta property="og:image" content="https://chiefchucke.com/mayday/Chief-Chuck-E-Carroll-headshot.jpg">
 <meta property="og:type" content="website">
@@ -24,6 +24,7 @@
 .lede{font-size:1.25rem;max-width:60ch}
 .counter{display:inline-block;margin:18px 0 0;padding:12px 18px;border:2px solid var(--brass);border-radius:8px;font-family:var(--display);font-size:1.6rem;text-transform:uppercase;letter-spacing:.03em;color:var(--brass)}
 .counter b{color:var(--bone);font-size:2.2rem}
+.counter[hidden]{display:none}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:40px;align-items:start;padding:28px 0 48px}
 .grid p{font-size:1.1rem;max-width:62ch}
 .ask{border-left:4px solid var(--ember);padding-left:14px;font-weight:600}
@@ -64,9 +65,9 @@
   <div class="wrap">
     <p class="kicker">Petition &middot; Check the Firefighter</p>
     <h1>We check the engine. Nobody checks the firefighter.</h1>
-    <p class="lede">Sign in 10 seconds. No account. No money ask. Just your name, email and ZIP code.</p>
+    <p class="lede">Sign the petition in 10 seconds. No account. No money ask. Just your name, email and ZIP code.</p>
     <a class="cta" href="#signbox" style="margin-top:14px">Sign now &darr;</a><br>
-    <div class="counter" id="counter" aria-live="polite"><b id="count">&hellip;</b> people have checked the firefighter</div>
+    <div class="counter" id="counter" aria-live="polite" hidden><b id="count">&hellip;</b> people have checked the firefighter</div>
   </div>
 </section>
 
@@ -140,9 +141,9 @@
 <script>
 (function(){
   var link = "https://chiefchucke.com/check/";
-  var msg = "Every shift we check the engine. Nobody checks the firefighter. Sign in 10 seconds, no account: " + link;
+  var msg = "Every shift we check the engine. Nobody checks the firefighter. Sign the petition in 10 seconds, no account: " + link;
   document.getElementById("sms").href = "sms:?&body=" + encodeURIComponent(msg);
-  function show(n){ document.getElementById("count").textContent = Number(n||0).toLocaleString(); }
+  function show(n){ n=Number(n||0); document.getElementById("count").textContent = n.toLocaleString(); document.getElementById("counter").hidden = n < 25; }
   fetch("/api/count").then(function(r){return r.json();}).then(function(d){show(d.total);}).catch(function(){ document.getElementById("counter").hidden = true; });
   document.getElementById("copy").onclick = function(){
     var b = this;
