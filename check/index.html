@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the Firefighter: Sign in 10 Seconds — Chief Chuck E Carroll</title>
+<meta name="description" content="Every shift we check the engine. Nobody checks the firefighter. Sign to ask for a paid, confidential mental health check-in once a year for every California firefighter. No account. No money. 10 seconds.">
+<meta property="og:title" content="Check the Firefighter: sign in 10 seconds">
+<meta property="og:description" content="We check the engine every shift. Nobody checks the firefighter. No account, no money ask. Name, email, ZIP. Done.">
+<meta property="og:image" content="https://chiefchucke.com/mayday/Chief-Chuck-E-Carroll-headshot.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiefchucke.com/check/">
+<link rel="icon" href="../img/logo-brain.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+.check-hero{padding:44px 0 20px;background:radial-gradient(60% 50% at 70% 100%,rgba(227,93,20,.28),transparent 70%),var(--soot)}
+.kicker{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#e3261a;font-size:1.3rem;margin:0 0 8px}
+.check-hero h1{font-size:clamp(2.6rem,8vw,5.6rem)}
+.lede{font-size:1.25rem;max-width:60ch}
+.counter{display:inline-block;margin:18px 0 0;padding:12px 18px;border:2px solid var(--brass);border-radius:8px;font-family:var(--display);font-size:1.6rem;text-transform:uppercase;letter-spacing:.03em;color:var(--brass)}
+.counter b{color:var(--bone);font-size:2.2rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:40px;align-items:start;padding:28px 0 48px}
+.grid p{font-size:1.1rem;max-width:62ch}
+.ask{border-left:4px solid var(--ember);padding-left:14px;font-weight:600}
+.ask ul{margin:8px 0 0;padding-left:20px;font-weight:400}
+.signbox{background:#1d1613;border:2px solid #e3261a;border-radius:10px;padding:24px;position:sticky;top:24px}
+.signbox h2{font-size:2.4rem;margin-bottom:4px}
+.signbox .sub{color:var(--ash);margin:0 0 14px;font-size:1rem}
+.signbox label{display:block;font-weight:600;margin:12px 0 4px}
+.signbox input[type=text],.signbox input[type=email]{width:100%;box-sizing:border-box;padding:12px;font-size:1.1rem;border-radius:6px;border:1px solid #4a3d35;background:#0f0c0a;color:var(--bone)}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+.roles label{font-weight:400;margin:0;display:flex;gap:8px;align-items:center;background:#0f0c0a;border:1px solid #3a2f29;border-radius:6px;padding:8px}
+.opt{display:flex;gap:8px;align-items:flex-start;font-weight:400 !important;font-size:.95rem}
+.signbox button{width:100%;margin-top:16px;background:var(--ember);color:#fff;border:0;border-radius:6px;padding:16px;font-family:var(--display);font-size:1.7rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.signbox button:disabled{opacity:.6;cursor:wait}
+.fine{color:var(--ash);font-size:.85rem;margin-top:12px}
+.err{color:#ff8a7a;font-weight:600;margin-top:10px;min-height:1.2em}
+.thanks h2{color:var(--brass)}
+.share{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.share a,.share button{display:block;text-align:center;text-decoration:none;background:transparent;border:2px solid var(--brass);color:var(--brass);border-radius:6px;padding:12px;font-family:var(--display);font-size:1.3rem;text-transform:uppercase;cursor:pointer;margin:0;width:100%}
+.together{background:#1d1613;border-radius:10px;padding:18px 20px;margin-top:24px;font-style:italic}
+@media (max-width:860px){.grid{grid-template-columns:1fr}.signbox{position:static}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../">Chief Chuck <span>E</span></a>
+    <ul>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../mayday/">MAYDAY</a></li>
+      <li><a href="../#contact">Contact</a></li>
+    </ul>
+    <a class="sub" href="https://www.youtube.com/channel/UCFE0pry6X_5_MDpT0-U_sJw?sub_confirmation=1">Subscribe on YouTube</a>
+  </div>
+</header>
+
+<section class="check-hero">
+  <div class="wrap">
+    <p class="kicker">Petition &middot; Check the Firefighter</p>
+    <h1>We check the engine. Nobody checks the firefighter.</h1>
+    <p class="lede">Sign in 10 seconds. No account. No money ask. Just your name, email and ZIP code.</p>
+    <div class="counter" id="counter" aria-live="polite"><b id="count">&hellip;</b> people have checked the firefighter</div>
+  </div>
+</section>
+
+<main class="wrap grid">
+  <div>
+    <p>Every shift, the first thing we did was check the engine. Oil. Tires. Lights. Pump. In my whole career, nobody ever checked the firefighter.</p>
+    <p>In 2017, more U.S. firefighters died by suicide than in the line of duty (Ruderman Family Foundation, 2018). Most of what we do about it comes after: after the breakdown, after the claim, after the funeral.</p>
+    <div class="ask">
+      <p style="margin:0">The ask: every California firefighter gets a mental health check-in once a year, the same as the annual physical.</p>
+      <ul>
+        <li><b>Paid,</b> on duty time</li>
+        <li><b>Confidential</b></li>
+        <li><b>Not</b> a fit-for-duty test. Nobody loses their job over a check-in.</li>
+      </ul>
+    </div>
+    <p>We filed this request with the Cal/OSHA Standards Board on November 28, 2026. Your signature shows them, and our lawmakers, that people want it. Your ZIP code lets us tell each lawmaker how many of their own voters signed.</p>
+    <div class="together">
+      <p style="margin:0">We're new to all this. We're just a bunch of survivors trying to figure it out with no training manual and no onboarding. We'll figure it out together. Always fighting for you.</p>
+      <p style="margin:.6em 0 0;font-style:normal">&mdash; Chief Chuck E Carroll, CEO, The UnNormal Foundation</p>
+    </div>
+    <p class="fine" style="margin-top:20px">Already signed on Change.org? Thank you, that counts too. We'll combine both lists and remove duplicates. <a href="https://www.change.org/p/check-the-firefighter-yearly-mental-health-checks-for-california-firefighters" style="color:var(--brass)">See the Change.org petition</a>.</p>
+    <p class="fine">Chief Chuck speaks for himself and The UnNormal Foundation, not any fire department or public agency. Struggling? Call or text 988. Veterans: 988, press 1. Responders: Safe Call Now, 206-459-3020.</p>
+  </div>
+
+  <aside class="signbox" id="signbox">
+    <form id="f" novalidate>
+      <h2>Sign it</h2>
+      <p class="sub">About 10 seconds. Free. Always.</p>
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" autocomplete="name" required maxlength="80">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required maxlength="120">
+      <label for="zip">ZIP code</label>
+      <input type="text" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="\d{5}" maxlength="5" required>
+      <label>I am a&hellip; <span style="font-weight:400;color:var(--ash)">(optional)</span></label>
+      <div class="roles">
+        <label><input type="radio" name="role" value="firefighter"> Firefighter</label>
+        <label><input type="radio" name="role" value="dispatcher"> Dispatcher</label>
+        <label><input type="radio" name="role" value="police"> Police</label>
+        <label><input type="radio" name="role" value="ems"> EMS</label>
+        <label><input type="radio" name="role" value="family"> Family</label>
+        <label><input type="radio" name="role" value="veteran"> Veteran</label>
+        <label style="grid-column:1/-1"><input type="radio" name="role" value="supporter" checked> Supporter</label>
+      </div>
+      <label class="opt"><input type="checkbox" name="updates"> Send me updates on the petition (a few emails, that's it)</label>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGZ4Fq-wPau1gfch" data-theme="dark" data-size="flexible" style="margin-top:14px"></div>
+      <button type="submit" id="btn">Check the Firefighter</button>
+      <div class="err" id="err" role="alert"></div>
+      <p class="fine">We will never sell or share your information. We use it only for this petition, and we'll email you only if you tick the box. <a href="/privacy/" style="color:var(--brass)">Privacy policy</a>.</p>
+    </form>
+    <div class="thanks" id="thanks" hidden>
+      <h2>Thank you.</h2>
+      <p id="thanksmsg">You just checked the firefighter.</p>
+      <p>Now the part that matters most: send it to one person who wore the uniform, or loves someone who did.</p>
+      <div class="share">
+        <a id="sms" href="#">Text it to someone</a>
+        <a id="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fchiefchucke.com%2Fcheck%2F" target="_blank" rel="noopener">Share on Facebook</a>
+        <button type="button" id="copy">Copy the link</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Nothing here is medical advice. If you're struggling, call or text 988 in the US. Veterans: 988, press 1. Responders: Safe Call Now, 206-459-3020. You are not alone.</p>
+    <p><a href="/privacy/">Privacy policy</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var link = "https://chiefchucke.com/check/";
+  var msg = "Every shift we check the engine. Nobody checks the firefighter. Sign in 10 seconds, no account: " + link;
+  document.getElementById("sms").href = "sms:?&body=" + encodeURIComponent(msg);
+  function show(n){ document.getElementById("count").textContent = Number(n||0).toLocaleString(); }
+  fetch("/api/count").then(function(r){return r.json();}).then(function(d){show(d.total);}).catch(function(){ document.getElementById("counter").hidden = true; });
+  document.getElementById("copy").onclick = function(){
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(function(){ b.textContent = "Link copied"; }, function(){ b.textContent = link; });
+  };
+  var f = document.getElementById("f"), err = document.getElementById("err"), btn = document.getElementById("btn");
+  f.addEventListener("submit", function(e){
+    e.preventDefault(); err.textContent = "";
+    var tokenEl = f.querySelector('[name="cf-turnstile-response"]');
+    var data = {
+      name: f.elements["name"].value, email: f.elements["email"].value, zip: f.elements["zip"].value,
+      role: (f.querySelector('input[name="role"]:checked')||{}).value,
+      updates: f.elements["updates"].checked,
+      token: tokenEl ? tokenEl.value : ""
+    };
+    if (!data.token) { err.textContent = "One second, we're checking you're a person. Try again in a moment."; return; }
+    btn.disabled = true; btn.textContent = "Signing...";
+    fetch("/api/sign", {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify(data)})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (!d.ok) { err.textContent = d.error || "Something went wrong. Please try again."; btn.disabled = false; btn.textContent = "Check the Firefighter"; if (window.turnstile) turnstile.reset(); return; }
+        show(d.total);
+        if (d.already) document.getElementById("thanksmsg").textContent = "You've already signed. Thank you for coming back.";
+        f.hidden = true; document.getElementById("thanks").hidden = false;
+      })
+      .catch(function(){ err.textContent = "Something went wrong. Please try again."; btn.disabled = false; btn.textContent = "Check the Firefighter"; });
+  });
+})();
+</script>
+</body>
+</html>

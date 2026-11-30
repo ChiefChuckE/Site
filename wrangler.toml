@@ -1,7 +1,15 @@
 name = "chiefchucke"
+main = "src/worker.js"
 compatibility_date = "2025-09-01"
 
 [assets]
 directory = "./"
+binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "check-the-firefighter"
+database_id = "51b6b838-483e-49ca-9b4b-c4f86eaad2d7"
