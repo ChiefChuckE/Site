@@ -1,3 +1,14 @@
+// The homepage is served from the worker so it can be updated without re-uploading every asset.
+import HOME from "../index.html";
+
+const HOME_HEADERS = {
+  "content-type": "text/html; charset=utf-8",
+  "cache-control": "public, max-age=0, must-revalidate",
+  "X-Frame-Options": "SAMEORIGIN",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+};
+
 // chiefchucke.com: static site + "Check the Firefighter" signature API
 const json = (obj, status = 200, extra = {}) =>
   new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json", "cache-control": "no-store", ...extra } });
@@ -47,6 +58,9 @@ export default {
     if (url.pathname === "/api/sign" && request.method === "POST") return sign(request, env);
     if (url.pathname === "/api/count") return json(await counts(env), 200, { "cache-control": "public, max-age=30" });
     if (url.pathname.startsWith("/api/")) return json({ ok: false }, 404);
+    if ((url.pathname === "/" || url.pathname === "/index.html") && (request.method === "GET" || request.method === "HEAD")) {
+      return new Response(request.method === "HEAD" ? null : HOME, { headers: HOME_HEADERS });
+    }
     return env.ASSETS.fetch(request);
   },
 };
