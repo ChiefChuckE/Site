@@ -58,6 +58,9 @@ export default {
     if (url.pathname === "/api/sign" && request.method === "POST") return sign(request, env);
     if (url.pathname === "/api/count") return json(await counts(env), 200, { "cache-control": "public, max-age=30" });
     if (url.pathname.startsWith("/api/")) return json({ ok: false }, 404);
+    if (url.pathname === "/ptsd" || url.pathname === "/ptsd/") {
+      return Response.redirect("https://myunnormallife.com/front?utm_source=chiefchucke&utm_medium=redirect&utm_campaign=front_s1", 302);
+    }
     if ((url.pathname === "/" || url.pathname === "/index.html") && (request.method === "GET" || request.method === "HEAD")) {
       return new Response(request.method === "HEAD" ? null : HOME, { headers: HOME_HEADERS });
     }
