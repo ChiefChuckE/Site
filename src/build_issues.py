@@ -86,7 +86,7 @@ ISSUES = [
    ('4. Write down the answer', 'Then post it in the comments on the video. Receipts matter.'),
   ],
   videos=[('QQWFYtzV60w','911 Dispatchers Are Still "Clerical." S. 725 Is Running Out of Time.','Dec. 17, 2026'),
-          ('9dO7nykA9xk','Who Fixes the Person Who Answers 911? | Check the Dispatcher | MAYDAY Day 39','Dec. 9, 2026')],
+          ('9dO7nykA9xk','MAYDAY Day 39: Check the Dispatcher','Dec. 9, 2026')],
   receipts=[
    ('S. 725, bill text and actions', 'Congress.gov', '119th Congress', 'https://www.congress.gov/bill/119th-congress/senate-bill/725'),
    ('H.R. 637, the 911 SAVES Act', 'Congress.gov', '119th Congress', 'https://www.congress.gov/bill/119th-congress/house-bill/637'),
