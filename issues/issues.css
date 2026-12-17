@@ -1,0 +1,49 @@
+.ihero{padding:36px 0 22px;background:radial-gradient(60% 60% at 80% 100%,rgba(227,93,20,.25),transparent 70%),var(--soot);border-bottom:1px solid #2e2520}
+.ihero h1{font-size:clamp(2.4rem,6vw,4.6rem)}
+.kicker{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--ember);font-size:1.15rem;margin:0 0 8px}
+.crumbs{margin:0 0 10px}.crumbs a{color:var(--ash);text-decoration:none;font-family:var(--display);text-transform:uppercase;letter-spacing:.04em}
+.lede{font-size:1.2rem;max-width:64ch}
+.status{font-family:var(--display);text-transform:uppercase;letter-spacing:.03em;color:var(--ash);font-size:1.15rem;margin:6px 0 14px}
+.status span{display:inline-block;background:var(--brass);color:#17120f;font-weight:800;padding:2px 10px;border-radius:4px;margin-right:6px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.jump a{border:1px solid #4a3d35;border-radius:4px;padding:6px 12px;text-decoration:none;color:var(--bone);font-family:var(--display);text-transform:uppercase;letter-spacing:.04em}
+.jump a:hover{border-color:var(--ember)}
+.ibody{padding-block:28px 48px}
+.ibody section{padding:22px 0;border-bottom:1px solid #2e2520;scroll-margin-top:80px}
+.ibody section:last-child{border-bottom:0}
+.ibody h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+.why{font-size:1.15rem;border-left:4px solid var(--ember);padding-left:14px}
+.facts{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:8px 18px;margin:18px 0 0;max-width:860px}
+.facts dt{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--brass);font-size:1.15rem}
+.facts dd{margin:0}
+.quotes{display:grid;gap:12px;margin-top:20px;max-width:860px}
+blockquote{margin:0;background:var(--char);border-left:4px solid var(--brass);padding:14px 18px;font-size:1.15rem;font-style:italic}
+blockquote cite{display:block;margin-top:6px;font-style:normal;color:var(--ash);font-size:.9rem}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.vids figure{margin:0}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;max-width:100%}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vids figcaption{margin-top:8px;font-size:.98rem}.vids figcaption span{color:var(--ash)}
+.act ol{margin:0;padding-left:0;list-style:none;display:grid;gap:10px;max-width:860px}
+.act li{background:var(--char);border-radius:8px;padding:14px 16px}
+.act li>b:first-child{display:block;font-family:var(--display);text-transform:uppercase;letter-spacing:.03em;font-size:1.3rem;color:var(--bone)}
+.note{color:var(--ash)}
+.rcpt{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:8px;max-width:860px}
+.rcpt li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;background:var(--char);padding:12px 14px;border-radius:6px}
+.rcpt li a{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.rcpt li span{color:var(--ash);font-size:.92rem}
+.plain{max-width:860px}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--ember);max-width:860px}
+.tl li{position:relative;padding:0 0 14px 10px}
+.tl li::before{content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ember)}
+.tl time{font-family:var(--display);text-transform:uppercase;color:var(--brass);font-size:1.15rem}
+.tl p{margin:0}
+.upd{list-style:none;padding:0;max-width:860px}.upd time{color:var(--brass);font-weight:600;margin-right:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.card{display:block;text-decoration:none;color:var(--bone);background:var(--char);border:1px solid #3a2f29;border-radius:10px;padding:20px}
+.card:hover{border-color:var(--ember)}
+.card h2{font-size:2.2rem}
+.card .more{color:var(--brass);font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;margin:0}
+.crisis{background:#2a1410;border-top:2px solid var(--ember)}
+.crisis p{margin:0;padding:16px 0;font-size:1.1rem;max-width:none}
+@media (max-width:640px){.facts{grid-template-columns:1fr}.facts dd{margin-bottom:8px}}

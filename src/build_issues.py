@@ -1,0 +1,243 @@
+# Builds chiefchucke.com/issues/ pages from the ISSUES list below.
+# To add an issue or an update: edit the data, run `python3 src/build_issues.py`, commit, push to main.
+import html, os, json
+ROOT = os.path.join(os.path.dirname(__file__), '..', 'issues')
+E = html.escape
+
+ISSUES = [
+ dict(
+  slug='safe-harbor',
+  kicker='Federal · Letter from 7 senators',
+  title='The Safe Harbor Letter',
+  status='Waiting on answers', status_note='Departments must answer by Jan. 29, 2027',
+  short=('On Dec. 11, 2026, seven U.S. senators from both parties asked five federal departments for "safe harbor" rules. '
+         'Safe harbor means a first responder can ask for mental health help without losing their job, their pay or their promotion.'),
+  why=('It\'s a good letter. But it starts after someone raises their hand. Prevention means nobody has to. '
+       'A paid, confidential check-in once a year, for everyone, makes it just part of the job, like a physical.'),
+  facts=[
+   ('Who signed', 'Sen. John Fetterman (led it), with Sens. Lankford, Grassley, Tillis, Gallego, Kim and Slotkin. 4 Democrats, 3 Republicans.'),
+   ('Sent to', 'Defense, Justice, Interior, Agriculture and Homeland Security.'),
+   ('Covers', 'Federal responders only: federal firefighters (including wildland crews), federal police, corrections officers and border agents. The letter also names EMTs, paramedics, and 911 and 988 operators. It does not cover city or county departments.'),
+   ('What it is', 'A letter, not a law. No senator from California signed it.'),
+   ('Deadline', 'Written answers due Jan. 29, 2027.'),
+  ],
+  quotes=[
+   ('"They should not face stigma or threats to their jobs for seeking treatment."', 'Letter from Sen. Fetterman et al., Dec. 11, 2026'),
+   ('Fitness-for-duty exams "should not be used to punish employees who seek help."', 'Letter from Sen. Fetterman et al., Dec. 11, 2026'),
+  ],
+  timeline=[
+   ('2023', 'Customs and Border Protection makes its own safe harbor rules. The letter points to it as a model.'),
+   ('Dec. 11, 2026', 'Seven senators send the letter to five departments.'),
+   ('Dec. 16, 2026', 'Chief\'s Pulse Report breaks it down (video below).'),
+   ('Jan. 29, 2027', 'Departments\' written answers due. We\'ll post them here.'),
+  ],
+  actions=[
+   ('Share the video', 'Most first responders never heard about this letter. Send it to one person on your crew.'),
+   ('Want prevention, not just protection?', 'Sign Check the Firefighter: a paid, confidential check-in once a year. <a href="/check/">Sign in 10 seconds</a>.'),
+  ],
+  videos=[('4fJKVoD298E','7 Senators Signed a Letter About First Responder Mental Health. You Never Heard About It.','Dec. 16, 2026')],
+  receipts=[
+   ('The letter (PDF)', 'U.S. Senate, Office of Sen. Fetterman', 'Dec. 11, 2026', 'https://www.fetterman.senate.gov/wp-content/uploads/2026/12/2026-12-11-Ltr-re-First-Responder-Mental-Health-FINAL.pdf'),
+   ('Fetterman press release', 'fetterman.senate.gov', 'Dec. 2026', 'https://www.fetterman.senate.gov/fetterman-colleagues-urge-agencies-to-protect-mental-health-and-jobs-of-first-responders/'),
+   ('Gallego press release', 'gallego.senate.gov', 'Dec. 2026', 'https://www.gallego.senate.gov/news/press-releases/gallego-colleagues-demand-the-administration-better-protect-mental-health-and-jobs-of-first-responders/'),
+  ],
+  coverage=[
+   ('Tampa Free Press', 'Dec. 14, 2026', 'https://www.tampafp.com/pennsylvania-sen-fetterman-teams-up-with-gop-to-protect-first-responders-who-seek-mental-health-care/'),
+   ('Cactus Politics', 'Dec. 14, 2026', 'https://cactuspolitics.com/2026/12/ruben-gallego-demands-that-departments-improve-mental-healthcare-for-their-first-responders/'),
+   ('WDAC radio', 'Dec. 15, 2026', 'https://wdac.com/senators-urge-safe-harbor-policies-to-protect-federal-first-responders/'),
+   ('Hyperlocal Loop', 'Dec. 2026', 'https://hyperlocalloop.com/bipartisan-senators-push-federal-protections-for-first-responders-seeking-mental-health-care/'),
+  ],
+  coverage_note='Not covered (as of Dec. 16, 2026): AP, NPR, the big fire and police trade sites, and every California outlet we checked.',
+  updates=[('Dec. 17, 2026', 'Issue page opened.')],
+ ),
+ dict(
+  slug='911-dispatchers',
+  kicker='Federal · S. 725, the Enhancing First Response Act',
+  title='911 Dispatchers Are Still "Clerical"',
+  status='Stuck in the House', status_note='Passed the Senate unanimously. No House vote.',
+  short=('The federal government still counts 911 dispatchers as "Office and Administrative Support," the same group as secretaries. '
+         'S. 725 would count them as protective service workers. The Senate passed it unanimously on Sept. 10, 2025. The House has never voted on it.'),
+  why=('Dispatchers hear the worst moment of a stranger\'s life, then take the next call. Studies find probable PTSD in 17.6% to 24.6% of dispatchers, '
+       'compared with 6.4% of firefighters. If the House does not vote before this Congress ends, the bill dies and dispatchers start over.'),
+  facts=[
+   ('The bill', 'S. 725, the Enhancing First Response Act (Senate: Klobuchar and Blackburn). House version: H.R. 637, the 911 SAVES Act (Torres).'),
+   ('Senate', 'Passed by unanimous consent, Sept. 10, 2025.'),
+   ('House', 'Received Sept. 11, 2025 and held at the desk. No vote since.'),
+   ('Champions', 'Reps. Norma Torres (D-CA) and Kat Cammack (R-FL), co-chairs of the NextGen 9-1-1 Caucus.'),
+   ('Deadline', 'The 119th Congress ends Jan. 3, 2027. The House can go home for the year before that.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('2017', 'The 911 SAVES Act is first introduced. Dispatchers have been asking ever since.'),
+   ('July 2019 & Sept. 2021', 'The House passes it twice as defense-bill amendments. Neither becomes law.'),
+   ('Jan. 22, 2025', 'H.R. 637 introduced in the House.'),
+   ('Sept. 10, 2025', 'Senate passes S. 725 unanimously.'),
+   ('Sept. 11, 2025', 'S. 725 arrives in the House and sits.'),
+   ('July 2, 2026', 'Reps. Cammack and Torres ask the Speaker to bring it to the floor.'),
+   ('Dec. 7, 2026', 'Torres and Cammack write House leadership again, asking for a vote before this Congress ends.'),
+   ('Dec. 9, 2026', 'MAYDAY Day 39, "Check the Dispatcher" (video below).'),
+   ('Dec. 17, 2026', 'Chief\'s Pulse Report update (video below).'),
+   ('Jan. 3, 2027', 'The 119th Congress ends. No vote means the bill dies.'),
+  ],
+  actions=[
+   ('1. Find your Representative', 'Go to <a href="https://www.house.gov/representatives/find-your-representative">house.gov</a> and put in your ZIP code.'),
+   ('2. Call', 'Capitol switchboard: <b>202-224-3121</b>. Ask for your Representative\'s office.'),
+   ('3. Ask one question', '"Will you push to bring S. 725 to a vote before the House goes home for the year?"'),
+   ('4. Write down the answer', 'Then post it in the comments on the video. Receipts matter.'),
+  ],
+  videos=[('QQWFYtzV60w','911 Dispatchers Are Still "Clerical." S. 725 Is Running Out of Time.','Dec. 17, 2026'),
+          ('9dO7nykA9xk','Who Fixes the Person Who Answers 911? | Check the Dispatcher | MAYDAY Day 39','Dec. 9, 2026')],
+  receipts=[
+   ('S. 725, bill text and actions', 'Congress.gov', '119th Congress', 'https://www.congress.gov/bill/119th-congress/senate-bill/725'),
+   ('H.R. 637, the 911 SAVES Act', 'Congress.gov', '119th Congress', 'https://www.congress.gov/bill/119th-congress/house-bill/637'),
+   ('Cammack and Torres letter to the Speaker (PDF)', 'via APCO International', 'July 2, 2026', 'https://www.apcointl.org/~documents/docs/ng911-caucus-letter070226?layout=file'),
+   ('NextGen 9-1-1 Caucus co-chairs urge House passage', 'APCO International', 'July 9, 2026', 'https://www.apcointl.org/psc/nextgen-9-1-1-caucus-co-chairs-urge-house-passage-of-enhancing-first-response-act/'),
+   ('Rep. Torres press releases (Dec. 7, 2026 letter)', 'torres.house.gov', 'Dec. 7, 2026', 'https://torres.house.gov/media-center/press-releases'),
+  ],
+  research=[
+   'Probable PTSD 17.6% to 24.6% in 911 dispatchers vs. 6.4% in firefighters (Lilly & Allen, 2015, cited in the 911.gov NG911 PTSD white paper).',
+   '2024 review of 7,759 call-handlers and dispatchers in 9 countries: PTSD 17.8%, depression 28.2% (Osório et al., Occupational Medicine, 2024).',
+  ],
+  coverage=[],
+  coverage_note='Barely covered on video. Reveal (Center for Investigative Reporting) is the strongest current coverage.',
+  updates=[('Dec. 17, 2026', 'Issue page opened. Thank you to Reps. Torres and Cammack.')],
+ ),
+ dict(
+  slug='check-the-firefighter',
+  kicker='California · Cal/OSHA petition',
+  title='Check the Firefighter',
+  status='Petition filed', status_note='Cal/OSHA Standards Board has 6 months to answer',
+  short=('Every shift, we check the engine. Nobody checks the firefighter. We asked California for a paid, confidential mental health check-in once a year '
+         'for every firefighter, the same as the annual physical. Not a fit-for-duty test. Nobody loses their job over it.'),
+  why=('California already has a firefighter PTSD presumption and peer support laws. What it doesn\'t have is a rule that checks on every firefighter before they have to raise their hand.'),
+  facts=[
+   ('Filed', 'Nov. 28, 2026, with the Cal/OSHA Occupational Safety and Health Standards Board, by Chief Chuck E Carroll for The UnNormal Foundation.'),
+   ('What happens next', 'The Board must grant or deny a petition within 6 months.'),
+   ('Signatures', 'Sign at chiefchucke.com/check. No account, no money ask.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('Nov. 28, 2026', 'Petition filed with the Cal/OSHA Standards Board. MAYDAY Day 28 video posted.'),
+   ('Nov. 30, 2026', 'Signature page opens at chiefchucke.com/check.'),
+   ('By May 2027', 'Board decision due (6 months from filing).'),
+  ],
+  actions=[
+   ('Sign it', '<a href="/check/">chiefchucke.com/check</a>. 10 seconds.'),
+   ('Share it', 'Send it to one firefighter, and one firefighter\'s family.'),
+  ],
+  videos=[('0-ugxi-3fI0','MAYDAY Day 28: Check the Firefighter','Nov. 28, 2026')],
+  receipts=[
+   ('How Cal/OSHA petitions work', 'CA Dept. of Industrial Relations', '', 'https://www.dir.ca.gov/oshsb/petitions.html'),
+   ('Sign the petition', 'chiefchucke.com', '', 'https://chiefchucke.com/check/'),
+   ('Change.org petition', 'Change.org', 'Nov. 28, 2026', 'https://www.change.org/p/check-the-firefighter-yearly-mental-health-checks-for-california-firefighters'),
+  ],
+  coverage=[], coverage_note='',
+  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the petition number from the Board.')],
+ ),
+]
+
+HEAD = '''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="https://chiefchucke.com/mayday/Chief-Chuck-E-Carroll-headshot.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiefchucke.com{path}">
+<link rel="icon" href="/img/logo-brain.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/issues/issues.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">Chief Chuck <span>E</span></a>
+    <ul>
+      <li><a href="/issues/">Issues</a></li>
+      <li><a href="/check/">Check the Firefighter</a></li>
+      <li><a href="/mayday/">MAYDAY</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <a class="sub" href="https://www.youtube.com/channel/UCFE0pry6X_5_MDpT0-U_sJw?sub_confirmation=1">Subscribe on YouTube</a>
+  </div>
+</header>
+'''
+FOOT = '''
+<section class="crisis"><div class="wrap">
+  <p><b>Hurting right now?</b> Call or text <b>988</b>. Veterans: 988, press 1. First responders: Safe Call Now, <b>206-459-3020</b>. You are not alone.</p>
+</div></section>
+<footer>
+  <div class="wrap">
+    <p>Chief Chuck E Carroll, CEO, The UnNormal Foundation. Nothing here is medical or legal advice. Every fact on these pages links to its source. See something wrong? Email <a href="mailto:Chief@MyUnNormalLife.com">Chief@MyUnNormalLife.com</a> and we'll fix it.</p>
+    <p><a href="https://chiefchucke.com">chiefchucke.com</a> · <a href="https://myunnormallife.com">myunnormallife.com</a> · <a href="https://differentfiresamefight.com">differentfiresamefight.com</a> · <a href="https://drinkordrive.org">drinkordrive.org</a> · <a href="/privacy/">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>
+'''
+
+def ext(url, text):
+    return f'<a href="{E(url)}" target="_blank" rel="noopener">{text}</a>'
+
+def page(i):
+    o = [HEAD.format(title=E(i['title'] + ' — Issues — Chief Chuck E Carroll'), desc=E(i['short'][:300]), path=f"/issues/{i['slug']}/")]
+    o.append(f'''<section class="ihero"><div class="wrap">
+  <p class="crumbs"><a href="/issues/">&larr; All issues</a></p>
+  <p class="kicker">{E(i['kicker'])}</p>
+  <h1>{E(i['title'])}</h1>
+  <p class="status"><span>{E(i['status'])}</span> {E(i['status_note'])}</p>
+  <p class="lede">{E(i['short'])}</p>
+  <nav class="jump"><a href="#videos">Videos</a><a href="#act">What you can do</a><a href="#receipts">Receipts</a><a href="#timeline">Timeline</a><a href="#updates">Updates</a></nav>
+</div></section>
+<main class="wrap ibody">
+<section><h2>Why it matters</h2><p class="why">{E(i['why'])}</p>
+<dl class="facts">''' + ''.join(f'<dt>{E(k)}</dt><dd>{E(v)}</dd>' for k, v in i['facts']) + '</dl>')
+    if i['quotes']:
+        o.append('<div class="quotes">' + ''.join(f'<blockquote>{E(q)}<cite>{E(c)}</cite></blockquote>' for q, c in i['quotes']) + '</div>')
+    o.append('</section>')
+    o.append('<section id="videos"><h2>Videos</h2><div class="vids">' + ''.join(
+        f'<figure><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{v}" title="{E(t)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>{E(t)} <span>{E(d)}</span> · {ext("https://www.youtube.com/watch?v="+v, "Watch on YouTube")}</figcaption></figure>'
+        for v, t, d in i['videos']) + '</div></section>')
+    o.append('<section id="act" class="act"><h2>What you can do</h2><ol>' + ''.join(f'<li><b>{E(k)}</b> {v}</li>' for k, v in i['actions']) + '</ol></section>')
+    o.append('<section id="receipts"><h2>Receipts</h2><p class="note">The original documents. Read them yourself.</p><ul class="rcpt">' + ''.join(
+        f'<li>{ext(u, E(t))}<span>{E(s)}{(" · " + E(d)) if d else ""}</span></li>' for t, s, d, u in i['receipts']) + '</ul>')
+    if i.get('research'):
+        o.append('<h3>The research</h3><ul class="plain">' + ''.join(f'<li>{E(r)}</li>' for r in i['research']) + '</ul>')
+    if i['coverage'] or i['coverage_note']:
+        o.append('<h3>Who covered it</h3>')
+        if i['coverage']:
+            o.append('<ul class="rcpt">' + ''.join(f'<li>{ext(u, E(n))}<span>{E(d)}</span></li>' for n, d, u in i['coverage']) + '</ul>')
+        if i['coverage_note']:
+            o.append(f'<p class="note">{E(i["coverage_note"])}</p>')
+    o.append('</section>')
+    o.append('<section id="timeline"><h2>Timeline</h2><ol class="tl">' + ''.join(f'<li><time>{E(d)}</time><p>{E(t)}</p></li>' for d, t in i['timeline']) + '</ol></section>')
+    o.append('<section id="updates"><h2>Updates</h2><ul class="upd">' + ''.join(f'<li><time>{E(d)}</time> {E(t)}</li>' for d, t in i['updates']) + '</ul></section>')
+    o.append('</main>' + FOOT)
+    return ''.join(o)
+
+def hub():
+    o = [HEAD.format(title='Issues — Chief Chuck E Carroll', desc='The issues we are fighting for first responders, with the videos, the documents and the receipts in one place.', path='/issues/')]
+    o.append('''<section class="ihero"><div class="wrap">
+  <p class="kicker">Different fire. Same fight.</p>
+  <h1>The Issues</h1>
+  <p class="lede">What we're fighting for, where it stands, and the receipts. Every page has the videos, the original documents, and what you can do today.</p>
+</div></section>
+<main class="wrap ibody"><div class="cards">''')
+    for i in ISSUES:
+        o.append(f'''<a class="card" href="/issues/{i['slug']}/"><p class="kicker">{E(i['kicker'])}</p><h2>{E(i['title'])}</h2><p class="status"><span>{E(i['status'])}</span> {E(i['status_note'])}</p><p>{E(i['short'][:230].rsplit(' ',1)[0])}…</p><p class="more">Videos, receipts and what you can do &rarr;</p></a>''')
+    o.append('</div></main>' + FOOT)
+    return ''.join(o)
+
+os.makedirs(ROOT, exist_ok=True)
+open(os.path.join(ROOT, 'index.html'), 'w').write(hub())
+for i in ISSUES:
+    d = os.path.join(ROOT, i['slug']); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w').write(page(i))
+print('built', len(ISSUES), 'issues')
