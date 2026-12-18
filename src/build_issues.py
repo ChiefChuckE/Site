@@ -134,6 +134,131 @@ ISSUES = [
   coverage=[], coverage_note='',
   updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the petition number from the Board.')],
  ),
+ dict(
+  slug='psob-benefits',
+  kicker='Federal · S. 3897, PSOB Expansion Act',
+  title='The Benefit That Makes Families Wait',
+  status='Passed Congress', status_note='Sent to the President (as of Dec. 17, 2026)',
+  short=('When a police officer, firefighter or EMS provider dies in the line of duty or is permanently disabled, the federal Public Safety Officers\' Benefits (PSOB) program pays a one-time benefit. '
+         'Families have waited years. S. 3897 puts deadlines on the program.'),
+  why=('In April 2026, 656 of 1,494 pending PSOB claims had been waiting a year or more. The AP found more than 120 waiting five years or longer. '
+       'Deadlines help families. But every dollar in this program is paid after the worst has already happened.'),
+  facts=[
+   ('The bill', 'S. 3897, the Officer John Barnes and Chief Michael Ansbro Public Safety Officers\' Benefit Program Expansion Act of 2026.'),
+   ('Sponsors', 'Sens. Kirsten Gillibrand (D-NY) and Ted Cruz (R-TX). Reps. Dave Min (D-CA) and Randy Weber (R-TX).'),
+   ('Votes', 'Senate: unanimous consent, August 2026. House: 392-8, Dec. 8, 2026.'),
+   ('What it changes', 'Missing paperwork flagged within 90 days. A decision within 270 days of a complete claim, or an interim payment. Subpoenas when agencies don\'t send records in 30 days. Yearly audits of claims pending over a year.'),
+   ('Who PSOB covers', 'Police, firefighters and EMS. Since a 2022 law, PTSD and suicide can qualify after certain events.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('May 18, 2018', 'Officer John Barnes is critically wounded in the Santa Fe High School shooting in Texas.'),
+   ('Aug. 16, 2022', 'The Public Safety Officer Support Act opens PSOB to PTSD and suicide after certain events.'),
+   ('Sept. 27, 2024', 'GAO reports PSOB claims nearly doubled to about 900 a year.'),
+   ('Apr. 19, 2026', 'PSOB report: 1,494 claims pending, 656 for a year or more.'),
+   ('Aug. 2026', 'Senate passes S. 3897 by unanimous consent.'),
+   ('Dec. 8, 2026', 'House passes S. 3897, 392-8.'),
+  ],
+  actions=[
+   ('Families waiting on a claim', 'The PSOB program page is <a href="https://bja.ojp.gov/program/psob">bja.ojp.gov/program/psob</a>.'),
+   ('Share the story', 'Send this page to a family, a chaplain or a union rep who helps with line-of-duty claims.'),
+  ],
+  videos=[],
+  receipts=[
+   ('Congress passes bill to speed PSOB benefits', 'Officer.com', 'Dec. 2026', 'https://www.officer.com/command-hq/news/55424028/congress-passes-bill-to-speed-death-and-disability-benefits-for-public-safety-officers'),
+   ('House roll call 340 (392-8)', 'Office of the Clerk, U.S. House', 'Dec. 8, 2026', 'https://clerk.house.gov/Votes/2026340'),
+   ('FOP statement on passage', 'Fraternal Order of Police', 'Dec. 8, 2026', 'https://fop.net/2026/12/fop-calls-passage-of-psob-expansion-bill-a-victory-for-injured-officers-and-survivor-families/'),
+   ('PSOB pending-claims report', 'Bureau of Justice Assistance', 'Apr. 19, 2026', 'https://bja.ojp.gov/program/psob/psob-data/current-psob-reports/180DayReport'),
+   ('GAO-24-105549: PSOB program review', 'U.S. GAO', 'Sept. 27, 2024', 'https://www.gao.gov/products/gao-24-105549'),
+  ],
+  coverage=[
+   ('AP: a widow still fighting a backlogged program', 'June 2025', 'https://www.yahoo.com/news/border-patrol-agent-died-2009-040314418.html'),
+   ('KPRC: six years later, Officer Barnes still fighting for benefits', 'May 16, 2024', 'https://www.click2houston.com/news/investigates/2024/05/16/six-years-after-mass-shooting-wounded-santa-fe-isd-police-officer-still-fighting-for-benefits'),
+  ],
+  coverage_note='',
+  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the President\'s signature.')],
+ ),
+ dict(
+  slug='hero-act',
+  kicker='Federal · S. 5704, the HERO Act',
+  title='The HERO Act: Counting What Nobody Counts',
+  status='Introduced', status_note='Senate HELP Committee',
+  short=('There is no official national count of first responder suicides. The HERO Act (Helping Emergency Responders Overcome) would build one, '
+         'fund peer support in fire and EMS departments, and train therapists on first responder culture.'),
+  why=('You can\'t fix what you don\'t count. But this bill counts us after we\'re gone. It doesn\'t put a yearly check-in in front of every firefighter before something goes wrong.'),
+  facts=[
+   ('The bill', 'S. 5704, Helping Emergency Responders Overcome (HERO) Act. Announced by Sen. Jacky Rosen (D-NV) on Dec. 15, 2026.'),
+   ('Cosponsor', 'Sen. Deb Fischer (R-NE).'),
+   ('What it does', 'A national suicide data system for public safety officers, with reports to Congress every two years. Peer support grants for fire and EMS. Training for therapists. Best practices for PTSD. The data can\'t be used to deny benefits.'),
+   ('History', 'A House version passed in May 2021 (H.R. 1480, Reps. Ami Bera and Brian Fitzpatrick) but never became law. Reintroduced in 2021, 2023 and 2026.'),
+   ('Still to confirm', 'The official bill text isn\'t posted yet. One summary lists 911 telecommunicators in the data system.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('2017', 'More U.S. firefighters and police die by suicide than in the line of duty (Ruderman Family Foundation, 2018).'),
+   ('May 2021', 'The House passes the HERO Act (H.R. 1480).'),
+   ('Aug. 2021', 'Senate version S. 2700 introduced. It does not pass.'),
+   ('2023', 'Reintroduced again (S. 1925 / H.R. 4274).'),
+   ('Dec. 15, 2026', 'Sen. Rosen announces the HERO Act again, with Sen. Fischer.'),
+  ],
+  actions=[
+   ('Read it yourself', 'The receipts below go to the original sources. We\'ll add the official text when it posts.'),
+   ('Share it', 'Send this to someone who runs a peer support team. Grants like this are written for them.'),
+  ],
+  videos=[],
+  receipts=[
+   ('Rosen announces bipartisan first responder mental health bill', 'rosen.senate.gov', 'Dec. 15, 2026', 'https://www.rosen.senate.gov/2026/12/15/rosen-introduces-bipartisan-bill-to-address-first-responder-mental-health/'),
+   ('S. 5704 summary and sponsors', 'Quiver Quantitative (bill tracker)', 'Dec. 2026', 'https://www.quiverquant.com/bills/119/s-5704'),
+   ('House passes HERO Act (2021)', 'JEMS', 'May 14, 2021', 'https://www.jems.com/issues/house-passes-hero-act-to-provide-mental-health-resources-to-first-responders/'),
+   ('HERO Act reintroduced in the Senate (2021)', 'IAFF', 'Aug. 17, 2021', 'https://www.iaff.org/news/iaff-endorsed-hero-act-introduced-in-the-senate/'),
+   ('HERO Act fact sheet', 'National Volunteer Fire Council', 'Feb. 2025', 'https://nvfc.org/wp-content/uploads/2025/02/HERO-Act-2025.pdf'),
+  ],
+  coverage=[], coverage_note='',
+  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the official bill text.')],
+ ),
+ dict(
+  slug='south-carolina-h3404',
+  kicker='South Carolina · H. 3404',
+  title='"Extraordinary and Unusual"',
+  status='Prefiled', status_note='S.C. House Labor, Commerce and Industry Committee; session starts January 2027',
+  short=('In South Carolina, a mental injury without a physical injury is covered by workers\' comp only if the job conditions were "extraordinary and unusual" '
+         'compared to the normal job. For a firefighter, a bad call is the normal job. H. 3404 would change that for PTSD after significant traumatic events.'),
+  why=('The worse the job, the harder it is to prove. And the bill counts hearing as witnessing, but it doesn\'t cover dispatchers, whose whole job is hearing it.'),
+  facts=[
+   ('The bill', 'H. 3404, adding Section 42-9-50 to the S.C. Code. Prefiled Dec. 10, 2026 for the 2027 session.'),
+   ('Sponsor', 'Rep. Tommy Pope (R-York).'),
+   ('Who it covers', 'Law enforcement officers and firefighters employed by state or local government, including volunteers.'),
+   ('Conditions', 'A PTSD diagnosis after a listed traumatic event. Clinical care through SCLEAP or SC FAST first. A doctor says you can\'t work.'),
+   ('Benefits', 'Two-thirds of weekly wages, up to 500 weeks. Takes effect Jan. 1, 2029.'),
+   ('Not covered', 'EMS (unless also a firefighter) and 911 dispatchers.'),
+  ],
+  quotes=[('"PTSD is a real thing."', 'Rep. Tommy Pope, Rock Hill Herald, 2016 (via WorkCompCentral)')],
+  timeline=[
+   ('2014', 'A version passes the S.C. House. It dies in the Senate.'),
+   ('2015', 'A Senate companion dies in committee.'),
+   ('2019', 'The S.C. Senate turns down S. 429.'),
+   ('Jan. 2025', 'H. 3261 (Pope) is introduced and stays in committee.'),
+   ('Dec. 10, 2026', 'H. 3404 prefiled for 2027.'),
+  ],
+  actions=[
+   ('South Carolina firefighters', 'SC FAST peer support: 844-972-3278 (S.C. State Firefighters\' Association).'),
+   ('Read the bill', '<a href="https://www.scstatehouse.gov/sess127_2027-2028/bills/3404">scstatehouse.gov: H. 3404</a>'),
+  ],
+  videos=[],
+  receipts=[
+   ('H. 3404 bill text and status', 'South Carolina General Assembly', 'Dec. 10, 2026', 'https://www.scstatehouse.gov/sess127_2027-2028/bills/3404'),
+   ('H. 3261 (2025 version)', 'South Carolina General Assembly', 'Jan. 14, 2025', 'https://www.scstatehouse.gov/sess126_2025-2026/bills/3261.htm'),
+   ('S.C. PTSD workers\' comp bill would cover officers and firefighters', 'Law Officer', 'Dec. 14, 2026', 'https://www.lawofficer.com/south-carolina-ptsd-workers-comp-bill/'),
+   ('Legislator will continue fight for PTSD coverage', 'WorkCompCentral', 'Aug. 30, 2016', 'https://www.workcompcentral.com/news/article/id/0b3af44b6ff8d45e7364600fab008ce7e175ebc3'),
+   ('SC FAST', 'S.C. State Firefighters\' Association', '', 'https://scfirefighters.org/advocacy/scfast/'),
+  ],
+  coverage=[
+   ('S.C. bill would expand PTSD comp coverage', 'Business Insurance', 'https://www.businessinsurance.com/s-c-bill-would-expand-ptsd-comp-coverage-for-first-responders/'),
+  ],
+  coverage_note='',
+  updates=[('Dec. 17, 2026', 'Issue page opened. The S.C. session starts in January.')],
+ ),
+
 ]
 
 HEAD = '''<!doctype html>
@@ -202,7 +327,7 @@ def page(i):
     if i['quotes']:
         o.append('<div class="quotes">' + ''.join(f'<blockquote>{E(q)}<cite>{E(c)}</cite></blockquote>' for q, c in i['quotes']) + '</div>')
     o.append('</section>')
-    o.append('<section id="videos"><h2>Videos</h2><div class="vids">' + ''.join(
+    o.append('<section id="videos"><h2>Videos</h2>' + ('' if i['videos'] else '<p class="note">The Chief\'s Pulse Report episode on this issue is coming soon.</p>') + '<div class="vids">' + ''.join(
         f'<figure><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{v}" title="{E(t)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>{E(t)} <span>{E(d)}</span> · {ext("https://www.youtube.com/watch?v="+v, "Watch on YouTube")}</figcaption></figure>'
         for v, t, d in i['videos']) + '</div></section>')
     o.append('<section id="act" class="act"><h2>What you can do</h2><ol>' + ''.join(f'<li><b>{E(k)}</b> {v}</li>' for k, v in i['actions']) + '</ol></section>')
