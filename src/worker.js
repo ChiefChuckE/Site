@@ -61,6 +61,9 @@ export default {
     if (url.pathname === "/ptsd" || url.pathname === "/ptsd/") {
       return Response.redirect("https://myunnormallife.com/front?utm_source=chiefchucke&utm_medium=redirect&utm_campaign=front_s1", 302);
     }
+    if (url.pathname === "/podcast" || url.pathname === "/podcast/") {
+      return Response.redirect("https://differentfiresamefight.com/podcast", 302);
+    }
     if ((url.pathname === "/" || url.pathname === "/index.html") && (request.method === "GET" || request.method === "HEAD")) {
       return new Response(request.method === "HEAD" ? null : HOME, { headers: HOME_HEADERS });
     }
