@@ -6,3 +6,7 @@
 /mayday/*.pdf
   Content-Type: application/pdf
   Content-Disposition: inline
+
+/media/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
