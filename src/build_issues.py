@@ -100,7 +100,8 @@ ISSUES = [
   ],
   coverage=[],
   coverage_note='Barely covered on video. Reveal (Center for Investigative Reporting) is the strongest current coverage.',
-  updates=[('Dec. 17, 2026', 'Issue page opened. Thank you to Reps. Torres and Cammack.')],
+  updates=[('Dec. 17, 2026', 'Issue page opened. Thank you to Reps. Torres and Cammack.'),
+           ('Dec. 22, 2026', 'See the bigger pattern: <a href="/issues/dispatchers-left-out/">Who Keeps Leaving Dispatchers Out?</a>')],
  ),
  dict(
   slug='check-the-firefighter',
@@ -195,7 +196,7 @@ ISSUES = [
   ],
   quotes=[],
   timeline=[
-   ('2017', 'More U.S. firefighters and police die by suicide than in the line of duty (Ruderman Family Foundation, 2018).'),
+   ('2017', 'At least 103 firefighters and 140 police officers die by suicide (243 total). 93 firefighters and 129 officers die in the line of duty (222 total). Ruderman Family Foundation, Apr. 2018.'),
    ('May 2021', 'The House passes the HERO Act (H.R. 1480).'),
    ('Aug. 2021', 'Senate version S. 2700 introduced. It does not pass.'),
    ('2023', 'Reintroduced again (S. 1925 / H.R. 4274).'),
@@ -212,9 +213,11 @@ ISSUES = [
    ('House passes HERO Act (2021)', 'JEMS', 'May 14, 2021', 'https://www.jems.com/issues/house-passes-hero-act-to-provide-mental-health-resources-to-first-responders/'),
    ('HERO Act reintroduced in the Senate (2021)', 'IAFF', 'Aug. 17, 2021', 'https://www.iaff.org/news/iaff-endorsed-hero-act-introduced-in-the-senate/'),
    ('HERO Act fact sheet', 'National Volunteer Fire Council', 'Feb. 2025', 'https://nvfc.org/wp-content/uploads/2025/02/HERO-Act-2025.pdf'),
+   ('Police officers and firefighters are more likely to die by suicide than in the line of duty', 'Ruderman Family Foundation', 'Apr. 10, 2018', 'https://rudermanfoundation.org/white_papers/police-officers-and-firefighters-are-more-likely-to-die-by-suicide-than-in-line-of-duty/'),
   ],
   coverage=[], coverage_note='',
-  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the official bill text.')],
+  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the official bill text.'),
+           ('Dec. 22, 2026', 'Added the 2017 suicide and line-of-duty numbers. Chief\'s Pulse Report episode on the HERO Act is finished and posts soon.')],
  ),
  dict(
   slug='south-carolina-h3404',
@@ -256,7 +259,93 @@ ISSUES = [
    ('S.C. bill would expand PTSD comp coverage', 'Business Insurance', 'https://www.businessinsurance.com/s-c-bill-would-expand-ptsd-comp-coverage-for-first-responders/'),
   ],
   coverage_note='',
-  updates=[('Dec. 17, 2026', 'Issue page opened. The S.C. session starts in January.')],
+  updates=[('Dec. 17, 2026', 'Issue page opened. The S.C. session starts in January.'),
+           ('Dec. 22, 2026', 'Added to our roundup of bills that leave dispatchers out: <a href="/issues/dispatchers-left-out/">Who Keeps Leaving Dispatchers Out?</a>')],
+ ),
+ dict(
+  slug='dispatchers-left-out',
+  kicker='Roundup · Federal and 6 states',
+  title='Who Keeps Leaving Dispatchers Out?',
+  status='Pattern', status_note='Dispatchers left out of 5 bills we tracked. 2 states named them.',
+  short=('Bill after bill says it covers "first responders." Then you read who it names, and the person who answers 911 is missing. '
+         'Here is every bill we tracked this year, and whether it covers dispatchers.'),
+  why=('Studies find probable PTSD in 17.6% to 24.6% of dispatchers, compared with 6.4% of firefighters. The people with some of the highest rates keep getting left off the list. '
+       'If a bill says it covers first responders, read who it actually names.'),
+  facts=[
+   ('Federal S. 725', 'Would stop calling dispatchers "clerical." Passed the Senate unanimously. No House vote. LEFT OUT (so far).'),
+   ('Florida SB 774 (2026)', 'Would have added 911 telecommunicators to Florida\'s first responder mental injury law. Passed the Senate 37-0. Died in the House, March 13, 2026. LEFT OUT.'),
+   ('Vermont S. 306 (2026)', 'Would have created a PTSD presumption for 911 call takers and dispatchers. Introduced January 2026 and sent to committee. It did not become law. LEFT OUT.'),
+   ('South Carolina H. 3404', 'Counts hearing a traumatic event as witnessing it, then covers only police and firefighters. LEFT OUT.'),
+   ('Virginia HB 1313', 'Starts Jan. 1, 2027. Police and firefighters, including volunteers and volunteer EMS. Not dispatchers. LEFT OUT.'),
+   ('New Jersey S2373/A2145', 'First Responders PTSD Protection Act, signed Jan. 15, 2026. Job protection for PTSD leave. Names "paid 9-1-1 first responder dispatchers." INCLUDED.'),
+   ('Illinois SB 2770', 'No-cost first responder counseling. Public safety telecommunicators are on the list. INCLUDED.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('Jan. 15, 2026', 'New Jersey signs its PTSD protection law. Dispatchers included.'),
+   ('Jan. 2026', 'Vermont S. 306 introduced.'),
+   ('Mar. 13, 2026', 'Florida SB 774 dies in the House after passing the Senate 37-0.'),
+   ('Apr. 8, 2026', 'Virginia HB 1313 approved. Dispatchers not included.'),
+   ('Dec. 10, 2026', 'South Carolina H. 3404 prefiled. Dispatchers not included.'),
+   ('Dec. 22, 2026', 'Chief\'s Pulse Report episode finished.'),
+  ],
+  actions=[
+   ('Send this to a dispatcher', 'Most of them have no idea how often they get left off the list.'),
+   ('Read the bill', 'When a bill says "first responders," find the definition section. That\'s where you see who is really covered.'),
+   ('Hurting?', 'Call or text 988. First responders, including dispatchers: Safe Call Now, 206-459-3020.'),
+  ],
+  videos=[],
+  receipts=[
+   ('S. 725 status', 'Congress.gov', '', 'https://www.congress.gov/bill/119th-congress/senate-bill/725'),
+   ('Florida SB 774 (2026) bill history', 'The Florida Senate', 'Mar. 13, 2026', 'https://www.flsenate.gov/Session/Bill/2026/774'),
+   ('Vermont S. 306 as introduced', 'Vermont General Assembly', 'Jan. 2026', 'https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0306/S-0306%20As%20Introduced.pdf'),
+   ('Vermont measure would expand PTSD benefits to 911 dispatchers', 'Business Insurance', 'Jan. 28, 2026', 'https://www.businessinsurance.com/vermont-bill-would-expand-ptsd-benefits-to-911-dispatchers/'),
+   ('South Carolina H. 3404', 'South Carolina General Assembly', 'Dec. 10, 2026', 'https://www.scstatehouse.gov/sess127_2027-2028/bills/3404'),
+   ('Virginia HB 1313 chaptered text (Acts 2026, ch. 465)', 'LegiScan', 'Apr. 8, 2026', 'https://legiscan.com/VA/text/HB1313/2026'),
+   ('New Jersey adds job protections for first responders diagnosed with PTSD', 'Insurance Journal', 'Jan. 16, 2026', 'https://amp.insurancejournal.com/news/east/2026/01/16/854459.htm'),
+   ('Illinois SB 2770 text', 'Illinois General Assembly', '', 'https://ilga.gov/ftp/legislation/104/SB/10400SB2770.htm'),
+  ],
+  research=['Lilly & Allen, 2015: probable PTSD in 17.6% to 24.6% of telecommunicators (cited in the 911.gov NG911 PTSD white paper).'],
+  coverage=[], coverage_note='',
+  updates=[('Dec. 22, 2026', 'Roundup page opened. More pages: <a href="/issues/911-dispatchers/">S. 725</a>, <a href="/issues/south-carolina-h3404/">South Carolina H. 3404</a>, <a href="/issues/new-year-new-laws/">Virginia and Illinois</a>.')],
+ ),
+ dict(
+  slug='new-year-new-laws',
+  kicker='Virginia HB 1313 · Illinois SB 2770',
+  title='New Year, New Laws',
+  status='Starts Jan. 1, 2027', status_note='Both laws are signed. Both take effect on New Year\'s Day.',
+  short=('On Jan. 1, 2027, two states change the rules for first responders with PTSD. In Virginia, a line-of-duty call with no physical injury can count. '
+         'In Illinois, coroners and medical examiners get the same no-cost counseling as other first responders.'),
+  why=('You shouldn\'t have to be bleeding for it to count. Virginia fixes that, with limits. But neither law puts a yearly check-in in front of everybody. That\'s still the missing piece.'),
+  facts=[
+   ('Virginia: the bill', 'HB 1313, Del. Katrina Callsen (D). Acts 2026, chapter 465, approved Apr. 8, 2026. Amends Code of Virginia § 65.2-107.'),
+   ('Virginia: what changes', 'Starting Jan. 1, 2027, a qualifying line-of-duty event with no physical injury can count for PTSD.'),
+   ('Virginia: who', 'Law enforcement and firefighters, including volunteer firefighters and volunteer EMS. Dispatchers are not in it.'),
+   ('Virginia: limits', 'Benefits up to 104 weeks from diagnosis. Nothing paid more than 4 years after the event. Only events on or after Jan. 1, 2027. No look-back.'),
+   ('Illinois: the bill', 'SB 2770, Sen. Patrick Joyce (D). Sen. Erica Harriss (R) also sponsored it. Signed July 2026.'),
+   ('Illinois: what changes', 'Starting Jan. 1, 2027, coroners, deputy coroners, medical examiners and deputy medical examiners get first responder mental health counseling with no deductible, copay or coinsurance.'),
+   ('Illinois: dispatchers', 'Public safety telecommunicators are already on the Illinois list.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('Apr. 8, 2026', 'Virginia HB 1313 approved (Acts 2026, ch. 465).'),
+   ('July 2026', 'Illinois SB 2770 signed.'),
+   ('Jan. 1, 2027', 'Both laws take effect.'),
+  ],
+  actions=[
+   ('Work in Virginia or Illinois?', 'Ask your union or HR what changes for you on Jan. 1.'),
+   ('Share it', 'Send this to your crew before New Year\'s.'),
+  ],
+  videos=[],
+  receipts=[
+   ('Virginia HB 1313 chaptered text (Acts 2026, ch. 465)', 'LegiScan', 'Apr. 8, 2026', 'https://legiscan.com/VA/text/HB1313/2026'),
+   ('Virginia HB 1313 fiscal impact statement', 'Virginia Legislative Information System', '2026', 'https://lis.blob.core.windows.net/files/1215106.PDF'),
+   ('Illinois SB 2770 text', 'Illinois General Assembly', '', 'https://ilga.gov/ftp/legislation/104/SB/10400SB2770.htm'),
+   ('Joyce measure to expand counseling to coroners signed into law', 'Sen. Patrick Joyce', '2026', 'https://senatorpatrickjoyce.com/news/9-press-releases/454-joyce-measure-to-expand-mental-health-counseling-to-coroners-signed-into-law'),
+   ('Harriss-sponsored measure signed into law', 'Sen. Erica Harriss', 'July 30, 2026', 'https://senatorericaharriss.com/senator-harriss-sponsored-measure-supporting-first-responder-mental-health-signed-into-law/'),
+  ],
+  coverage=[], coverage_note='',
+  updates=[('Dec. 22, 2026', 'Issue page opened. Chief\'s Pulse Report episode is finished and posts before Jan. 1.')],
  ),
 
 ]
@@ -343,7 +432,7 @@ def page(i):
             o.append(f'<p class="note">{E(i["coverage_note"])}</p>')
     o.append('</section>')
     o.append('<section id="timeline"><h2>Timeline</h2><ol class="tl">' + ''.join(f'<li><time>{E(d)}</time><p>{E(t)}</p></li>' for d, t in i['timeline']) + '</ol></section>')
-    o.append('<section id="updates"><h2>Updates</h2><ul class="upd">' + ''.join(f'<li><time>{E(d)}</time> {E(t)}</li>' for d, t in i['updates']) + '</ul></section>')
+    o.append('<section id="updates"><h2>Updates</h2><ul class="upd">' + ''.join(f'<li><time>{E(d)}</time> {t}</li>' for d, t in i['updates']) + '</ul></section>')
     o.append('</main>' + FOOT)
     return ''.join(o)
 
