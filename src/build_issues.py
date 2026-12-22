@@ -139,7 +139,7 @@ ISSUES = [
   slug='psob-benefits',
   kicker='Federal · S. 3897, PSOB Expansion Act',
   title='The Benefit That Makes Families Wait',
-  status='Passed Congress', status_note='Sent to the President (as of Dec. 17, 2026)',
+  status='On the President\'s desk', status_note='Presented Dec. 18, 2026. His 10-day clock runs through Dec. 30.',
   short=('When a police officer, firefighter or EMS provider dies in the line of duty or is permanently disabled, the federal Public Safety Officers\' Benefits (PSOB) program pays a one-time benefit. '
          'Families have waited years. S. 3897 puts deadlines on the program.'),
   why=('In April 2026, 656 of 1,494 pending PSOB claims had been waiting a year or more. The AP found more than 120 waiting five years or longer. '
@@ -159,6 +159,8 @@ ISSUES = [
    ('Apr. 19, 2026', 'PSOB report: 1,494 claims pending, 656 for a year or more.'),
    ('Aug. 2026', 'Senate passes S. 3897 by unanimous consent.'),
    ('Dec. 8, 2026', 'House passes S. 3897, 392-8.'),
+   ('Dec. 18, 2026', 'S. 3897 is presented to the President. He has 10 days, Sundays not counted.'),
+   ('Dec. 30, 2026', 'Last day of the 10-day clock, by our count.'),
   ],
   actions=[
    ('Families waiting on a claim', 'The PSOB program page is <a href="https://bja.ojp.gov/program/psob">bja.ojp.gov/program/psob</a>.'),
@@ -170,6 +172,7 @@ ISSUES = [
    ('House roll call 340 (392-8)', 'Office of the Clerk, U.S. House', 'Dec. 8, 2026', 'https://clerk.house.gov/Votes/2026340'),
    ('FOP statement on passage', 'Fraternal Order of Police', 'Dec. 8, 2026', 'https://fop.net/2026/12/fop-calls-passage-of-psob-expansion-bill-a-victory-for-injured-officers-and-survivor-families/'),
    ('PSOB pending-claims report', 'Bureau of Justice Assistance', 'Apr. 19, 2026', 'https://bja.ojp.gov/program/psob/psob-data/current-psob-reports/180DayReport'),
+   ('S. 3897 official bill status', 'GovInfo', 'Dec. 19, 2026', 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3897.xml'),
    ('GAO-24-105549: PSOB program review', 'U.S. GAO', 'Sept. 27, 2024', 'https://www.gao.gov/products/gao-24-105549'),
   ],
   coverage=[
@@ -177,7 +180,8 @@ ISSUES = [
    ('KPRC: six years later, Officer Barnes still fighting for benefits', 'May 16, 2024', 'https://www.click2houston.com/news/investigates/2024/05/16/six-years-after-mass-shooting-wounded-santa-fe-isd-police-officer-still-fighting-for-benefits'),
   ],
   coverage_note='',
-  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the President\'s signature.')],
+  updates=[('Dec. 17, 2026', 'Issue page opened. Waiting on the President\'s signature.'),
+           ('Dec. 22, 2026', 'Correction: the official record shows the bill reached the President Dec. 18, not Dec. 17. Not signed as of the Dec. 19 official record.')],
  ),
  dict(
   slug='hero-act',
