@@ -1,0 +1,37 @@
+
+<div class="wrap hero">
+<span class="eyebrow">Get In FRONT of PTSD · Starts January 1</span>
+<h1>The plan nobody handed you.</h1>
+<p class="lede">Eight short, free videos and a free 16-page Field Guide. For firefighters, first responders, and the people who love them. No sign-up.</p>
+<div class="btns"><a class="btn primary" href="/files/front-field-guide.pdf" download="Get-In-FRONT-Field-Guide.pdf">Get the free Field Guide (PDF)</a><a class="btn ghost" href="#trailer">Watch the trailer</a></div>
+</div>
+<section id="trailer"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:start">
+<figure class="meet" style="margin:0 auto;width:100%"><div style="position:relative;width:100%;max-width:380px;margin:0 auto;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/2o9i6Q6OBDg?rel=0&amp;playsinline=1" title="Get In FRONT of PTSD trailer, 92 seconds, with captions" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><figcaption>The trailer (92 seconds). Some scenes were made with AI.</figcaption></figure>
+<div style="display:grid;gap:18px">
+<div class="head" style="margin:0"><span class="eyebrow">Coming January 1</span><h2>One chief. Eight pieces. Eight days.</h2></div>
+<div class="card"><h3>Watch</h3><p>A new piece every day, January 1 to 8, at 1601 (4:01 PM Pacific).</p><div class="btns"><a class="btn primary" href="https://www.youtube.com/channel/UCFE0pry6X_5_MDpT0-U_sJw">YouTube</a><a class="btn ghost" href="https://www.facebook.com/ChiefChucke">Facebook</a></div></div>
+<div class="card"><h3>Listen</h3><p>Look for <b>Different Fire, Same Fight</b>. Pieces 1 to 4 drop January 1. Pieces 5 to 8 drop January 4.</p><div class="btns"><a class="btn ghost" href="https://podcasts.apple.com/podcast/different-fire-same-fight-with-chief-chuck/id6847187866">Apple Podcasts</a><a class="btn ghost" href="https://open.spotify.com/show/5vV44C4X3jyXi8qVfkKswh">Spotify</a><a class="btn ghost" href="https://music.amazon.com/podcasts/3d7651ca-c93b-4197-ad4e-3f5787a5a70a">Amazon Music</a><a class="btn ghost" href="https://pca.st/bfcajcm4">Pocket Casts</a></div></div>
+</div></div></section>
+<section><div class="wrap"><div class="note"><span class="eyebrow">Need help right now?</span>
+<h2 style="margin:6px 0">You don't have to wait.</h2>
+<p>Call or text <a href="tel:988"><strong>988</strong></a>, 24 hours a day. Veterans, press 1.</p>
+<p>First responders and families: <strong>Safe Call Now</strong>, <a href="tel:2064593020"><strong>206-459-3020</strong></a>, 24 hours, confidential.</p>
+<p>In danger right now: call <a href="tel:911"><strong>911</strong></a>.</p></div></div></section>
+<section id="inside"><div class="wrap"><div class="head"><span class="eyebrow">What's inside</span><h2>The Field Guide matches the show, piece by piece.</h2><p>Watching or listening to Get In FRONT of PTSD? Each piece has its own pages, so you can go right to them.</p></div>
+<div class="grid">
+<div class="card"><span class="eyebrow">Piece 1 · pages 1–2</span><h3>Nobody handed me this</h3><p>Why this guide exists, and what it is and isn't.</p></div>
+<div class="card"><span class="eyebrow">Piece 2 · pages 3–4</span><h3>The 8 Words</h3><p>PTSD, PTSI, trauma, trigger, hypervigilance, cumulative stress, moral injury, peer support.</p></div>
+<div class="card"><span class="eyebrow">Piece 3 · pages 4–5</span><h3>The four-week line</h3><p>How to tell a rough few weeks from an injury that needs help.</p></div>
+<div class="card"><span class="eyebrow">Piece 4 · pages 5–7</span><h3>The lookouts</h3><p>The signs to watch for in yourself, early, and how the calls stack up.</p></div>
+<div class="card"><span class="eyebrow">Piece 5 · pages 8–9, 13</span><h3>Pack the go-bag</h3><p>A six-line plan you fill in on a calm day, plus a one-page debrief.</p></div>
+<div class="card"><span class="eyebrow">Piece 6 · pages 9–12</span><h3>Crew, captain, family</h3><p>What to watch for and what to say. Page 11 is written for your captain.</p></div>
+<div class="card"><span class="eyebrow">Piece 7 · pages 14–15</span><h3>Where to turn</h3><p>Real numbers, checked, and the exact words to say when someone picks up.</p></div>
+<div class="card"><span class="eyebrow">Piece 8 · the whole guide</span><h3>Putting it together</h3><p>All of it, in one place. Print it and keep it where you'll see it.</p></div>
+</div>
+<div class="btns" style="margin-top:24px"><a class="btn primary" href="/files/front-field-guide.pdf" download="Get-In-FRONT-Field-Guide.pdf">Get the free Field Guide (PDF)</a></div></div></section>
+<section><div class="wrap grid">
+<div class="card"><span class="eyebrow">Departments and academies</span><h3>Copies with your own numbers</h3><p>We can print the Field Guide with your EAP and peer support numbers filled in, for your whole department or academy class.</p><a class="more" href="mailto:Chief@MyUnNormalLife.com?subject=Field%20Guide%20copies%20for%20our%20department">Email Chief@MyUnNormalLife.com →</a></div>
+<div class="card"><span class="eyebrow">Watch and listen</span><h3>Get In FRONT of PTSD</h3><p>The show that goes with this guide, on the Different Fire, Same Fight podcast and YouTube.</p><a class="more" href="https://differentfiresamefight.com">DifferentFireSameFight.com →</a></div>
+<div class="card"><span class="eyebrow">Keep this work free</span><h3>Help us print more</h3><p>Every guide is free. Your gift puts one in the hands of a new firefighter.</p><a class="more" href="/donate">Donate →</a></div>
+</div></section>
+<section><div class="wrap"><p style="color:var(--soft);font-size:.95em">Education from a peer, not medical advice. Only a licensed professional can diagnose you. The UnNormal Foundation is independent and does not represent any fire department or agency.</p></div></section>
