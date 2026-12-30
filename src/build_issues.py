@@ -34,7 +34,7 @@ ISSUES = [
    ('Work on a hand crew?', 'Tell Chuck how many days straight you have worked in the smoke. <a href="mailto:Chief@MyUnNormalLife.com?subject=Wildland%20smoke">Email Chuck</a>'),
    ('Share it', 'Send this page to somebody on a hand crew.'),
   ],
-  videos=[],
+  videos=[('RdSmxeBSyco', 'Smoke Now. Better Masks Later.', 'Dec. 30, 2026')],
   receipts=[
    ('Senate passes Curtis bill on respiratory protection', 'Sen. John Curtis', 'Dec. 18, 2026', 'https://www.curtis.senate.gov/newsroom/press-releases/senate-passes-curtis-bill-to-mandate-respiratory-protection-requirements-for-federal-firefighters/'),
    ('House sponsors on the bill signed into law', 'Rep. George Whitesides', 'Dec. 24, 2026', 'https://whitesides.house.gov/2026/12/24/reps-whitesides-fong-min-secure-first-ever-respiratory-protections-for-federal-wildland-firefighters-celebrate-bipartisan-bill-signed-into-law/'),
