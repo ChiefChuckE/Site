@@ -6,6 +6,47 @@ E = html.escape
 
 ISSUES = [
  dict(
+  slug='wildland-smoke',
+  kicker='Healthy Lungs for Heroes Act · S. 5930 · S. 5931',
+  title='Smoke Now. Better Masks Later.',
+  status='One law signed. Two bills waiting.', status_note='The smoke law was signed Dec. 23, 2026. Two Senate bills must pass before this Congress ends on Jan. 3, 2027, or they start over.',
+  short=('At a building fire, you wear an air pack. On a wildfire, hand crews work in the smoke. A new law orders a plan for better masks and a smoke limit. '
+         'No mask is fully certified for wildfire yet.'),
+  why=('Lungs, injuries, families. All good, all needed. But none of the three adds a check on the firefighter\'s mind before something breaks. That is my opinion.'),
+  facts=[
+   ('The law', 'Healthy Lungs for Heroes Act. Signed Dec. 23, 2026, as part of the 2026 Farm Bill. Led by Sen. Adam Schiff (D-CA) and Sen. John Curtis (R-UT).'),
+   ('The mask plan', 'The Forest Service, working with Interior, has one year to write a plan to make the gear available. That puts it at Dec. 23, 2027.'),
+   ('The smoke limit', 'The law also orders a smoke exposure standard. I found no deadline for that part.'),
+   ('Masks right now', 'Since June 24, 2026, federal crews can wear an N95 for lighter work like mop-up, after training. N95s do not stop carbon monoxide.'),
+   ('Bill 1: S. 5930', 'Injury insurance for federal wildland firefighters. Pays $25,000 to $100,000. The government pays half the cost. Sen. Tim Sheehy (R-MT) and Sen. Alex Padilla (D-CA).'),
+   ('Bill 2: S. 5931', 'A fund for families. Up to $10,000 when a federal wildland firefighter is killed on duty, plus travel help up to $10,000 if they are killed or badly hurt. Same two senators.'),
+   ('Who is left out', 'State, county and contract crews are not in the two bills. The smoke law does cover federal contract crews.'),
+  ],
+  quotes=[],
+  timeline=[
+   ('June 24, 2026', 'Federal crews get the OK for N95s on the fire line for lighter work, after training.'),
+   ('Dec. 11, 2026', 'S. 5930 and S. 5931 are introduced in the Senate.'),
+   ('Dec. 23, 2026', 'The Healthy Lungs for Heroes Act is signed into law.'),
+   ('Jan. 3, 2027', 'This Congress ends. Bills that did not pass start over.'),
+   ('Dec. 23, 2027', 'The mask plan is due.'),
+  ],
+  actions=[
+   ('Work on a hand crew?', 'Tell Chuck how many days straight you have worked in the smoke. <a href="mailto:Chief@MyUnNormalLife.com?subject=Wildland%20smoke">Email Chuck</a>'),
+   ('Share it', 'Send this page to somebody on a hand crew.'),
+  ],
+  videos=[],
+  receipts=[
+   ('Senate passes Curtis bill on respiratory protection', 'Sen. John Curtis', 'Dec. 18, 2026', 'https://www.curtis.senate.gov/newsroom/press-releases/senate-passes-curtis-bill-to-mandate-respiratory-protection-requirements-for-federal-firefighters/'),
+   ('House sponsors on the bill signed into law', 'Rep. George Whitesides', 'Dec. 24, 2026', 'https://whitesides.house.gov/2026/12/24/reps-whitesides-fong-min-secure-first-ever-respiratory-protections-for-federal-wildland-firefighters-celebrate-bipartisan-bill-signed-into-law/'),
+   ('What the new law says, and what it leaves out', 'The Hotshot Wake Up', 'Dec. 24, 2026', 'https://thehotshotwakeup.substack.com/p/new-law-creates-wildfire-smoke-task'),
+   ('N95 respirators: where they can and cannot be used', 'National Interagency Fire Center', '2026', 'https://health.nifc.gov/node/9'),
+   ('S. 5930, Wildland Firefighter Insurance Modernization Act of 2026', 'GovInfo', 'Dec. 11, 2026', 'https://www.govinfo.gov/app/details/BILLS-119s5930is'),
+   ('S. 5931, Wildland Firefighter Family Benefits Fund Act', 'GovInfo', 'Dec. 11, 2026', 'https://www.govinfo.gov/app/details/BILLS-119s5931is'),
+  ],
+  coverage=[], coverage_note='',
+  updates=[('Dec. 30, 2026', 'Issue page opened with the Chief\'s Pulse Report episode.')],
+ ),
+ dict(
   slug='safe-harbor',
   kicker='Federal · Letter from 7 senators',
   title='The Safe Harbor Letter',
